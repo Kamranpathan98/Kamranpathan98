@@ -1,16 +1,36 @@
-## Hi there 👋
+# Kamran Pathan
 
-<!--
-**Kamranpathan98/Kamranpathan98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend-focused Software Engineer with 5+ years of experience | React, TypeScript, Node.js | Frontend Architecture | Multi-Tenant SaaS
 
-Here are some ideas to get you started:
+## Enterprise frontend engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+At Aloha Technology I work on an enterprise ERM application with React, TypeScript and Redux Toolkit.
+I led its migration from Angular 2, built reusable component architecture, delivered real-time
+dashboards over WebSockets and improved load and render performance. I also review code and mentor
+junior developers.
+
+## Independent product development
+
+Built on my own, outside my employment. Both are in development and their source is private.
+
+- **Multi-Tenant SaaS ERP Platform:** NestJS, PostgreSQL Row-Level Security, role-based access,
+  transaction-safe financial workflows and automated regression tests.
+- **RewardBite:** restaurant SaaS for ordering, billing and operational workflows.
+
+## Public work
+
+- [frontend-platform](https://github.com/Kamranpathan98/frontend-platform): a statically generated
+  MDX site for frontend interview preparation, in TypeScript
+  ([live](https://frontend-platform-ten.vercel.app)).
+
+## Stack
+
+- **Frontend:** React, TypeScript, JavaScript, Redux Toolkit
+- **Backend and data:** Node.js, NestJS, PostgreSQL, REST APIs
+
+## Technical interests
+
+Frontend architecture and component systems, rendering performance, multi-tenant data design and
+maintainable, well-tested code.
+
+[LinkedIn](https://www.linkedin.com/in/kamranpathan-dev/)
