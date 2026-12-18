@@ -33,4 +33,4 @@ Built on my own, outside my employment. Both are in development and their source
 Frontend architecture and component systems, rendering performance, multi-tenant data design and
 maintainable, well-tested code.
 
-[LinkedIn](https://www.linkedin.com/in/kamranpathan-dev/)
+[Portfolio](https://kamranpathan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kamranpathan-dev/)
